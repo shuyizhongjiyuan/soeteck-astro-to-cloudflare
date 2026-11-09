@@ -141,7 +141,7 @@ export const ABOUT_EN: AboutContent = {
 
   introEyebrow: 'Who We Are',
   introTitle: 'Power and cooling infrastructure built for critical environments.',
-  introP1: 'SOETECK, also known as SHUYI in Chinese, is a professional manufacturer of critical infrastructure solutions in China, specializing in critical power and precision cooling systems for data centers and telecom.',
+  introP1: 'SOETECK is a professional manufacturer of critical infrastructure solutions in China, specializing in critical power and precision cooling systems for data centers and telecom.',
   introP2: 'We design and supply integrated data center solutions, including prefabricated containerized, micro modular, and rack data centers. Our products include precision air conditioners, UPS systems, PDUs, VRLA batteries, and other equipment used in critical environments.',
   introProofs: [
     'Hefei manufacturing base',

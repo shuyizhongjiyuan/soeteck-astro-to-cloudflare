@@ -11,11 +11,12 @@ interface Props {
 const { globalConfig, lang = 'en' } = Astro.props
 
 // zh footer 版权行本地化（公司法定全称）；en/ru/pt/es 保持英文注册名
+// 2026-11 公司英文注册名变更为 SOETECK；版权行由代码固定（CMS footer.copyrightText 是插件硬编码旧名，暂不参与渲染）。
 const footerYear = new Date().getFullYear()
 const footerCopyright =
   lang === 'zh'
     ? `© ${footerYear} 合肥数益科技有限公司 版权所有。`
-    : (globalConfig.footer.copyrightText || `&copy; ${footerYear} HEFEI SHUYI DIGITAL POWER CO., LTD. All rights reserved.`)
+    : `© ${footerYear} HEFEI SOETECK DIGITAL POWER CO., LTD. All rights reserved.`
 
 // 将 API 返回的 /en/ 路径转为当前语言路径
 function localizePath(apiPath: string): string {
