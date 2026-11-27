@@ -81,7 +81,7 @@ export function getOrganizationConfig(): OrganizationConfig {
       'Soeteck provides premium power protection, precision cooling, and data center infrastructure solutions for mission-critical environments worldwide.',
     sameAs: [
       'https://www.linkedin.com/company/soeteck/',
-      'https://www.facebook.com/Soeteck',
+      'https://www.facebook.com/soeteckofficial',
       'https://www.youtube.com/@Soeteck',
     ],
     contactPoint: {
